@@ -8,7 +8,7 @@ Claude Code workspace for the SCT project — a PowerShell-based toolset for man
 |--------|---------|
 | `SCT.ps1` | Main entry point; loads settings and launches the GUI |
 | `TestSystemConnection.ps1` | Verifies connectivity to all configured servers |
-| `TestNetworkComponetsConnection.ps1` | Pings and reports status of network equipment |
+| `TestNetworkComponentsConnection.ps1` | Pings and reports status of network equipment |
 | `SystemStatus.ps1` | Displays live system and service health |
 | `ShutdownAll.ps1` | Gracefully shuts down all managed nodes |
 
